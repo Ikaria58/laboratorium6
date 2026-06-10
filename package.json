@@ -1,0 +1,14 @@
+{
+  "name": "technologie-webowe-lab6",
+  "version": "1.0.0",
+  "description": "Projekt bloga z integracją bazy danych Supabase",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Student",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "dayjs": "^1.11.13"
+  }
+}

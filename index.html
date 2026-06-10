@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strona z artykułami</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Nunito', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 p-6">
+
+    <div class="max-w-[700px] mx-auto">
+        
+        <h1 class="text-3xl font-black text-center mb-6" style="color: #2EC4B6;">
+            Artykuły z bazy danych
+        </h1>
+
+        <div class="mb-4 text-right">
+            <label for="sortSelect">Sortowanie: </label>
+            <select id="sortSelect" class="border border-gray-400 p-1 bg-white">
+                <option value="&order=created_at.asc">po dacie rosnąco</option>
+                <option value="&order=created_at.desc">po dacie malejąco</option>
+                <option value="&order=title.asc">po nazwie alfabetycznie</option>
+            </select>
+        </div>
+
+        <div id="articles-list" class="space-y-4"></div>
+
+        <hr class="my-8 border-gray-300">
+
+        <div class="bg-white p-4 border border-gray-300">
+            <h2 class="text-xl font-bold mb-4">Dodaj nowy artykuł</h2>
+            <form id="article-form" class="space-y-3">
+                <div>
+                    <label class="block text-sm">Tytuł:</label>
+                    <input type="text" id="title" required class="w-full p-2 border border-gray-300">
+                </div>
+                <div>
+                    <label class="block text-sm">Podtytuł:</label>
+                    <input type="text" id="subtitle" required class="w-full p-2 border border-gray-300">
+                </div>
+                <div>
+                    <label class="block text-sm">Autor:</label>
+                    <input type="text" id="author" required class="w-full p-2 border border-gray-300">
+                </div>
+                <div>
+                    <label class="block text-sm">Data utworzenia (opcjonalnie):</label>
+                    <input type="datetime-local" id="created_at" class="w-full p-2 border border-gray-300">
+                </div>
+                <div>
+                    <label class="block text-sm">Treść:</label>
+                    <textarea id="content" rows="4" required class="w-full p-2 border border-gray-300"></textarea>
+                </div>
+                <button type="submit" class="w-full text-white font-bold py-2 px-4 transition" style="background-color: #2EC4B6;">
+                    Dodaj artykuł
+                </button>
+            </form>
+        </div>
+
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
