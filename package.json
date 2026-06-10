@@ -1,7 +1,7 @@
 {
-  "name": "technologie-webowe-lab6",
+  "name": "laboratorium6",
   "version": "1.0.0",
-  "description": "Projekt bloga z integracją bazy danych Supabase",
+  "description": "Projekt strony z integracją bazy danych Supabase",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
